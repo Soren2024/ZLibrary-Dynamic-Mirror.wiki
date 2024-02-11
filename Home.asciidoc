@@ -1,0 +1,3 @@
+Welcome to the ZLibrary-Dynamic-Mirror wiki!
+
+This project relies on edge computing to prevent ISPs from blocking server IP, if you want to sponsor us, please click "Sponsor" above.
